@@ -16,7 +16,7 @@
 
 ---
 
-## Full Research Suites (Launch Offer ~50% Off · Extra 20% Off with `LAUNCH20`)
+## Full Research Suites (Launch Offer ~50% Off · Extra 20% Off with `GITHUB20`)
 
 - **[Alcyone Complete Researcher Suite (5-in-1 Bundle)](https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=org_profile&utm_campaign=launch)** — All 5 Python, R, AI Agent, Tables & LaTeX Rebuttal kits in one bundle
 - **[Alcyone Publication Figure Kit (Python)](https://alcyonecraft.gumroad.com/l/publication-figure-kit?utm_source=github&utm_medium=org_profile&utm_campaign=launch)** — 8 journal-ready templates + automated bounding-box & print-size QA checker
