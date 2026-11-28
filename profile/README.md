@@ -2,19 +2,20 @@
 
 **Publication-grade scientific figure templates, automated journal tables, PRISMA 2020 tooling, and anti-hallucination AI research workflows.**
 
-- **Website & Free Browser QA Tools**: https://alcyonecraft.github.io/tools.html
+- **Website & Free Browser QA Tools**: https://alcyonecraft.pages.dev/tools.html ([GitHub Pages](https://alcyonecraft.github.io/tools.html))
 - **Technical Guides (Hashnode)**: https://alcyonecraft.hashnode.dev
 - **Research Updates (Bluesky)**: https://bsky.app/profile/alcyonecraft.bsky.social
 
 ---
 
-## Free MIT Open-Source Starters (7 Repositories)
+## Free MIT Open-Source Starters (8 Repositories)
 
 | Repository | Stack | What You Get |
 | --- | --- | --- |
 | [publication-figure-starter](https://github.com/alcyonecraft/publication-figure-starter) | Python · Matplotlib · SciPy | Subgroup forest plot & paired slopegraph with >= 7 pt print calibration and 400 dpi PNG + vector PDF export |
 | [r-biomed-figure-starter](https://github.com/alcyonecraft/r-biomed-figure-starter) | R · ggplot2 · survival | Kaplan-Meier curve + aligned risk table & DEG volcano plot with zero brittle wrapper dependencies |
 | [academic-agent-starter](https://github.com/alcyonecraft/academic-agent-starter) | Python stdlib · Agent Skills | Zero-dependency English academic De-AI prose linter + skill guardrails preserving exact statistics |
+| [alcyone-prose-lint](https://github.com/alcyonecraft/alcyone-prose-lint) | Python stdlib · CLI (PyPI-ready) | Zero-dependency academic De-AI prose & numeric-token drift linter CLI |
 | [journal-tables-starter](https://github.com/alcyonecraft/journal-tables-starter) | Python · pandas · LaTeX | Automated `booktabs` benchmark tables with `↑/↓` direction headers and best/second-best highlights |
 | [latex-rebuttal-starter](https://github.com/alcyonecraft/latex-rebuttal-starter) | LaTeX · Overleaf | Zero-blue point-by-point response letter starter with neutral-gray reviewer boxes |
 | [academic-slides-starter](https://github.com/alcyonecraft/academic-slides-starter) | Python · `python-pptx` · Beamer | Pure-white 16:9 defense & conference oral presentation deck starter |
